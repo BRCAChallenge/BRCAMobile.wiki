@@ -8,7 +8,7 @@ To facilitate testing, you can enable the debug menu by pressing the version tex
 
 Since the production server produces releases every month, it's easier to test if you connect to our "mock server" that produces releases on a much more frequent basis.
 
-You should subscribe to variant **"c.956A>C"**, as the mock server creates a new version including just that variant with a cycling pathogenicity status every 10 minutes.
+You should subscribe to variant **"c.956A>C"**, as the mock server creates a new version including just that variant with a cycling pathogenicity status.
 
 It's much easier to test notifications if you enable the following options on the dev settings screen:
 
@@ -16,6 +16,6 @@ It's much easier to test notifications if you enable the following options on th
 - **Quicker Refresh Interval:** sets the "backoff" timer to 10-20 minutes rather than 12-24 hours. Note that background tasks will run opportunistically with a usual minimum period of 15 minutes on both Android and iOS.
 - **Show Version in Notify Title:** adds a "(vXXX) " prefix to received notifications, which helps to show the sequence of fetched versions at a glance.
 
-## Mock Server Information
+## Mock Server Details
 
 The mock server mocks the paths /backend/data/release and /backend/data/. It appends a new entry to the "versions" list every 10 minutes, consisting of a changed pathogenicity for a single variant. More details available at https://github.com/falquaddoomi/brca-mobile-mockserver (ask if you'd like access).
