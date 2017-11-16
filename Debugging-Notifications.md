@@ -6,13 +6,13 @@ To facilitate testing, you can enable the debug menu by pressing the version tex
 
 ## Testing Notifications
 
+You should subscribe to variant **"c.956A>C"**, as the mock server creates a new version including just that variant with a cycling pathogenicity status every 10 minutes.
+
 It's much easier to test notifications if you enable the following options on the dev settings screen:
 
-- **Mock Refresh Server**, connects to a "mock server" that provides a subset of paths from brcaexchange.org (which is what is queried if this option is unchecked)
-- **Quicker Refresh Interval*, sets the "backoff" timer to 10-20 minutes rather than 12-24 hours. Note that background tasks will run opportunistically with a usual minimum period of 15 minutes on both Android and iOS.
-- **Show Version in Notify Title**, adds a "(v100) " prefix to received notifications, which helps to show the sequence of fetched notifications at a glance.
-
-You should subscribe to variant "c.956A>C", as the mock server creates a new version including just that variant with a cycling pathogenicity status every 10 minutes.
+- **Mock Refresh Server:** connects to a "mock server" that provides a subset of paths from brcaexchange.org (which is what is queried if this option is unchecked)
+- **Quicker Refresh Interval:** sets the "backoff" timer to 10-20 minutes rather than 12-24 hours. Note that background tasks will run opportunistically with a usual minimum period of 15 minutes on both Android and iOS.
+- **Show Version in Notify Title:** adds a "(vXXX) " prefix to received notifications, which helps to show the sequence of fetched versions at a glance.
 
 ## Mock Server Information
 
