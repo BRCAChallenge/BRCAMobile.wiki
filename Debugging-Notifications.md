@@ -6,6 +6,8 @@ To facilitate testing, you can enable the debug menu by pressing the version tex
 
 ## Testing Notifications
 
+Since the production server produces releases every month, it's easier to test if you connect to our "mock server" that produces releases on a much more frequent basis.
+
 You should subscribe to variant **"c.956A>C"**, as the mock server creates a new version including just that variant with a cycling pathogenicity status every 10 minutes.
 
 It's much easier to test notifications if you enable the following options on the dev settings screen:
